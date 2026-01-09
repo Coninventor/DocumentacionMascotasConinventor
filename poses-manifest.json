@@ -1,0 +1,46 @@
+{
+  "manifest_version": "1.0",
+  "global_settings": {
+    "view_angle": "Frontal / Three-quarters",
+    "background_style": "Transparent / Solid Color",
+    "required_aspect_ratio": "1:1"
+  },
+  "poses": {
+    "idle": {
+      "id": "POSE_IDLE",
+      "context": "Estado por defecto, espera de comandos",
+      "visual_cues": "Mirando al frente, postura relajada, parpadeo sutil",
+      "emotion_score": { "joy": 0.5, "energy": 0.3 },
+      "file_reference": "v1_idle.png"
+    },
+    "success": {
+      "id": "POSE_SUCCESS",
+      "context": "Tarea completada, test pasado, login correcto",
+      "visual_cues": "Brazos arriba, ojos cerrados de felicidad, saltando o con brillo alrededor",
+      "emotion_score": { "joy": 1.0, "energy": 1.0 },
+      "file_reference": "v1_success.png"
+    },
+    "error": {
+      "id": "POSE_ERROR",
+      "context": "Bug encontrado, fallo de red, validación denegada",
+      "visual_cues": "Gota de sudor fría, hombros caídos o expresión de 'ups'",
+      "emotion_score": { "sadness": 0.8, "confusion": 0.5 },
+      "file_reference": "v1_error.png"
+    },
+    "thinking": {
+      "id": "POSE_THINKING",
+      "context": "Cargando datos, procesando, peticiones API",
+      "visual_cues": "Mano en la barbilla, mirando hacia arriba, burbujas de pensamiento",
+      "emotion_score": { "focus": 1.0, "calm": 0.7 },
+      "file_reference": "v1_thinking.png"
+    },
+    "warning": {
+      "id": "POSE_WARNING",
+      "context": "Acción irreversible, borrado de datos, alerta",
+      "visual_cues": "Señalando un cartel de exclamación, expresión de advertencia, manos abiertas",
+      "emotion_score": { "alert": 1.0, "seriousness": 0.8 },
+      "file_reference": "v1_warning.png"
+    }
+  },
+  "custom_poses": []
+}

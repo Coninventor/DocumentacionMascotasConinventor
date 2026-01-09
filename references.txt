@@ -1,0 +1,39 @@
+==========================================================
+REPORTE DE REFERENCIAS E INSPIRACIÓN: [Nombre del Personaje]
+==========================================================
+
+1. ESTILO VISUAL (Art Style)
+----------------------------------------------------------
+Inspiración para el trazo, sombreado y técnica.
+- [Nombre/Link]: Explicación breve (ej. "Me gusta el grosor de línea de este artista")
+- [Nombre/Link]: (ej. "Paleta de colores pastel similar a esta referencia")
+
+2. ANATOMÍA Y FORMA (Shape & Anatomy)
+----------------------------------------------------------
+Referencias de otros personajes o animales que sirvieron de base.
+- [Nombre/Link]: (ej. "Basado en la forma circular de Kirby para que se vea amigable")
+- [Nombre/Link]: (ej. "Proporciones de extremidades largas como en Adventure Time")
+
+3. PERSONALIDAD Y ACTITUD (Vibe & Mood)
+----------------------------------------------------------
+Personajes existentes que comparten el mismo "espíritu".
+- [Nombre/Link]: (ej. "Sarcástico como Bender de Futurama")
+- [Nombre/Link]: (ej. "Silencioso pero servicial como Wall-E")
+
+4. MOODBOARD / TABLEROS EXTERNOS
+----------------------------------------------------------
+- Pinterest/Behance/Dribbble: [Pegar Link Aquí]
+
+5. NOTA DE DIFERENCIACIÓN (Evitar Plagio)
+----------------------------------------------------------
+¿Qué hace que este personaje sea ÚNICO frente a las referencias de arriba?
+- [Punto 1]: (ej. "A diferencia de la referencia X, este personaje tiene ojos cuadrados")
+- [Punto 2]: (ej. "El esquema de color se aleja del original usando neones")
+
+6. CRÉDITOS DE RECURSOS EXTERNOS (Si aplica)
+----------------------------------------------------------
+Si usaste algún pincel, textura o base con licencia.
+- [Recurso]: [Link a la licencia o autor]
+
+==========================================================
+Generado el: [Fecha]

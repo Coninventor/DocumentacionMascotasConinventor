@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "name": "Nombre del Personaje",
+    "version": "1.1",
+    "created_at": "2023-10-27",
+    "category": "Mascot / Companion"
+  },
+  "physical_description": {
+    "species": "Ej: Mapache cyborg, Nube viviente",
+    "anatomy": {
+      "body_type": "Ej: Humanoide, Chibi, Amorfo, Cuadrúpedo",
+      "height_ratio": "Ej: 2 cabezas de alto",
+      "features": {
+        "head": "Grande y redondeada",
+        "eyes": "Ojos grandes neón, sin pupilas",
+        "limbs": "Brazos cortos sin dedos definidos",
+        "tail": "Corta y esponjosa"
+      }
+    },
+    "distinguishing_marks": [
+      "Cicatriz en forma de X en la oreja izquierda",
+      "Antena que brilla cuando hay errores de consola"
+    ],
+    "clothing_accessories": [
+      {
+        "item": "Capa",
+        "color": "Dark Gray",
+        "is_removable": false
+      }
+    ]
+  },
+  "visual_style": {
+    "art_technique": "Pixel Art / Vector / Hand-drawn",
+    "line_specs": {
+      "has_outline": true,
+      "outline_weight": "2px",
+      "outline_color": "#000000"
+    },
+    "shading": {
+      "type": "Flat / Cel-shaded / Soft",
+      "light_source": "Top-left"
+    },
+    "constraints": [
+      "No usar degradados",
+      "No separar las piezas del cuerpo"
+    ]
+  },
+  "color_palette": {
+    "primary": { "name": "Deep Space", "hex": "#1A1A2E" },
+    "secondary": { "name": "Neon Cyan", "hex": "#00F5FF" },
+    "accent": { "name": "Error Red", "hex": "#FF4B2B" },
+    "background_hint": { "hex": "#F0F0F0", "note": "Color de fondo sugerido para contraste" }
+  },
+  "personality": {
+    "traits": ["optimista", "sarcástico", "meticuloso"],
+    "archetype": "the helper / the rebel / the sage",
+    "catchphrase": "¡Código limpio, mente limpia!"
+  },
+  "emotions_map": {
+    "idle": "v1_neutral.png",
+    "error": "v1_sad.png",
+    "success": "v1_happy.png"
+  }
+}
+
